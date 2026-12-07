@@ -89,8 +89,11 @@ Open http://localhost:5173.
 ## Team
 
 **Vantaloc Space** (team Binary Bandits), NASA Space Apps Challenge 2026.
-Team Member: 
-Hasin Ishrak Labib,
-Kazi Walid Hasan,
-Tijul Kabir Toha
 
+| Name | Role |
+|---|---|
+| **Hasin Ishrak Labib** | Team lead of Vantaloc Space and main architect: game design, story, code, art and NASA data integration |
+| Kazi Walid Hasan | Consultant and contributor |
+| Tijul Kabir Toha | Consultant and contributor (Part 3 launch scenes) |
+
+This repository is published by Hasin Ishrak Labib with the team's permission.
